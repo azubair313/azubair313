@@ -3,7 +3,7 @@
 **Full-Stack Software Engineer** at **[Sylergy Digital](https://sylergy.net)** — designing and shipping bespoke internal software, edge-native platforms, AI workflows, and accessible mobile/web applications.
 
 [![Sylergy Digital](https://img.shields.io/badge/Sylergy_Digital-sylergy.net-0F172A?style=flat-square)](https://sylergy.net)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Abu_Zubair-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abu-zubair-a7482b1b7/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Abu_Zubair-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abu-zubair/)
 [![Email](https://img.shields.io/badge/Email-studio.zubair%40gmail.com-334155?style=flat-square&logo=gmail&logoColor=white)](mailto:studio.zubair@gmail.com)
 
 ---
