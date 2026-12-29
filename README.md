@@ -1,36 +1,78 @@
-# Abu Zubair
+<p align="center">
+  <img src="./assets/banner.png" alt="Abu Zubair — Full-Stack Software Engineer at Sylergy" width="100%" />
+</p>
 
-**Full-Stack Software Engineer** at **[Sylergy Digital](https://sylergy.net)** — designing and shipping bespoke internal software, edge-native platforms, AI workflows, and accessible mobile/web applications.
-
-[![Sylergy Digital](https://img.shields.io/badge/Sylergy_Digital-sylergy.net-0F172A?style=flat-square)](https://sylergy.net)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Abu_Zubair-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abu-zubair/)
-[![Email](https://img.shields.io/badge/Email-studio.zubair%40gmail.com-334155?style=flat-square&logo=gmail&logoColor=white)](mailto:studio.zubair@gmail.com)
+<p align="center">
+  <a href="https://sylergy.net"><img src="https://img.shields.io/badge/Sylergy-sylergy.net-263944?style=for-the-badge&labelColor=EC571B" alt="Sylergy" /></a>&nbsp;
+  <a href="https://www.linkedin.com/in/abu-zubair/"><img src="https://img.shields.io/badge/LinkedIn-abu--zubair-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>&nbsp;
+  <a href="https://www.linkedin.com/company/sylergy/"><img src="https://img.shields.io/badge/Company-Sylergy-1E293B?style=for-the-badge&logo=linkedin&logoColor=white" alt="Sylergy LinkedIn" /></a>&nbsp;
+  <a href="mailto:studio.zubair@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-334155?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
 
 ---
 
 ### What I Build
 
-- **Bespoke Internal Systems & AI Workflows** — Production TypeScript platforms, custom CRMs, client portals, and Cloudflare-native backends (`Workers`, `D1`, `R2`, `KV`, `Hono`, `Next.js`, `Astro`, `Drizzle ORM`) at [Sylergy Digital](https://sylergy.net).
-- **Accessible Software** — **Pathok (BlindReader)**, an offline-first native Android (`Kotlin`, `Jetpack Compose`, `Room`, `Hilt`) Bangla book reader with a chunked TTS audio pipeline for visually impaired readers, and **BrailleType Academy**, a multi-tenant 6-dot Braille & QWERTY typing PWA across English, Bangla, Urdu, and Arabic.
-- **Open-Source Developer Tools** — Practical utilities for AI-assisted engineering and Linux desktop workflows.
+- **Bespoke Internal Systems & Edge Platforms @ [Sylergy](https://sylergy.net)** — Custom operational tools, client portals, CRMs, and AI-assisted workflows built end-to-end on `TypeScript`, `Cloudflare Workers / D1 / R2`, `Next.js`, `Hono`, `Astro`, and `Drizzle ORM`.
+- **Accessible & Offline-First Software** — **Pathok (BlindReader)**, a native Android (`Kotlin`, `Jetpack Compose`, `Room`, `Hilt`) offline Bangla/English reader engineered for blind users with chunked TTS and TalkBack ergonomics, and **BrailleType Academy**, a multi-language (`EN` · `BN` · `UR` · `AR`) 6-dot Braille & QWERTY typing PWA.
+- **Open-Source Developer Tooling** — Small, practical tools for running AI coding agents safely from anywhere and local offline desktop productivity on Linux.
 
 ---
 
-### Highlighted Open-Source Projects
+### Featured Open Source & Public Builds
 
-| Project | Description | Stack |
-|---|---|---|
-| **[telegram-agent-relay](https://github.com/azubair313/telegram-agent-relay)** | Message your terminal AI coding agent (Claude Code, Codex, Gemini, Aider) from Telegram via long polling & tmux — text, files, and voice notes with strict owner-gating. | `TypeScript`, `Node.js`, `tmux`, `Linux / macOS` |
-| **[talkatoo](https://github.com/azubair313/talkatoo)** | 100% offline toggle-to-talk voice dictation & speech-to-text for Linux / Wayland (Ubuntu & GNOME) powered by `faster-whisper`, PipeWire, D-Bus, and `ydotool`. | `Python`, `faster-whisper`, `PipeWire`, `Wayland` |
-| **[vellum_astro](https://github.com/azubair313/vellum_astro)** | Accessible, Lighthouse-90+ marketing site for UK estate & lettings software deployed on Cloudflare Pages with a Worker lead-capture route. | `Astro`, `Cloudflare Pages/Workers`, `CSS` |
-| **[b.ond](https://github.com/azubair313/b.ond)** | Mobile-first, GDPR-conscious dental clinic web application with AI-augmented conversion funnel. | `Next.js 16`, `React 19`, `TypeScript`, `Tailwind v4` |
-| **[edu_kids](https://github.com/azubair313/edu_kids)** | Interactive React Native learning playground & mini-games for young children with audio and voice prompts. | `React Native`, `TypeScript` |
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <strong><a href="https://github.com/azubair313/telegram-agent-relay">telegram-agent-relay</a></strong> &nbsp;<code>v0.3.0</code><br/>
+      Bridge terminal AI coding agents (Claude Code, Codex, Gemini, Aider) and people via Telegram &amp; multi-agent rooms — long polling, <code>tmux</code>, voice/files, strict owner-gating, zero inbound ports.<br/><br/>
+      <sub><code>TypeScript</code> · <code>Node.js</code> · <code>tmux</code> · <code>CI + Releases</code></sub>
+    </td>
+    <td width="50%" valign="top">
+      <strong><a href="https://github.com/azubair313/talkatoo">talkatoo</a></strong><br/>
+      100% offline toggle-to-talk voice dictation &amp; speech-to-text for Linux / Wayland (Ubuntu &amp; GNOME), powered by <code>faster-whisper</code>, PipeWire, D-Bus, and <code>ydotool</code>.<br/><br/>
+      <sub><code>Python</code> · <code>faster-whisper</code> · <code>PipeWire</code> · <code>Wayland</code></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <strong><a href="https://github.com/azubair313/vellum_astro">vellum_astro</a></strong><br/>
+      Accessible, Lighthouse-90+ marketing architecture for UK property software deployed on Cloudflare Pages with an edge Worker lead-capture pipeline.<br/><br/>
+      <sub><code>Astro</code> · <code>Cloudflare Pages / Workers</code> · <code>Accessibility</code></sub>
+    </td>
+    <td width="50%" valign="top">
+      <strong><a href="https://github.com/azubair313/edu_kids">edu_kids</a></strong><br/>
+      Interactive React Native learning playground and audio-guided mini-games for young children with voice prompts and tactile feedback.<br/><br/>
+      <sub><code>React Native</code> · <code>TypeScript</code> · <code>Audio UX</code></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <strong><a href="https://github.com/azubair313/poc_ai_venue_reservation">poc_ai_venue_reservation</a></strong><br/>
+      Natural-language venue search and booking proof of concept combining structured tool calling with Claude AI.<br/><br/>
+      <sub><code>TypeScript</code> · <code>Claude AI</code> · <code>NLP</code></sub>
+    </td>
+    <td width="50%" valign="top">
+      <strong><a href="https://github.com/azubair313/finance-dashboard">finance-dashboard</a></strong><br/>
+      Minimal, fast personal finance dashboard prototype exploring clean information density with Astro 5 and Tailwind CSS v4.<br/><br/>
+      <sub><code>Astro 5</code> · <code>Tailwind v4</code> · <code>TypeScript</code></sub>
+    </td>
+  </tr>
+</table>
 
 ---
 
-### Core Stack
+### Core Toolbox
 
-- **Languages:** TypeScript, Kotlin, Python, JavaScript, SQL
-- **Web & Mobile:** React, Next.js, Astro, Preact, Android (Jetpack Compose, Room, Hilt), PWAs
-- **Backend & Edge:** Cloudflare Workers, D1, R2, KV, Hono, Node.js, Drizzle ORM, PostgreSQL, REST APIs
-- **AI & Tooling:** LLM workflows, MCP servers, `faster-whisper`, Vitest, Playwright, Docker, GitHub Actions, Linux
+| Domain | Technologies |
+| :--- | :--- |
+| **Languages** | `TypeScript` · `Kotlin` · `Python` · `JavaScript` · `SQL` |
+| **Web & Edge** | `Cloudflare Workers / D1 / R2 / KV` · `React` · `Next.js` · `Astro` · `Hono` · `Tailwind CSS` |
+| **Mobile & A11y** | `Android (Jetpack Compose, Room, Hilt)` · `React Native` · `TalkBack / WCAG 2.2 AA` · `PWAs` |
+| **Data, AI & Tooling** | `Drizzle ORM` · `PostgreSQL` · `SQLite` · `LLM & MCP Workflows` · `Vitest` · `Playwright` · `Docker` · `Linux` |
+
+---
+
+<p align="center">
+  <sub>Based in Makkah · Working remotely with <a href="https://sylergy.net">Sylergy</a> (London) · Always happy to talk Cloudflare, Android accessibility, or AI developer tooling.</sub>
+</p>
