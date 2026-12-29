@@ -14,14 +14,26 @@
 ### What I Build
 
 - **Bespoke Internal Systems & Edge Platforms @ [Sylergy](https://sylergy.net)** — Custom operational tools, client portals, CRMs, and AI-assisted workflows built end-to-end on `TypeScript`, `Cloudflare Workers / D1 / R2`, `Next.js`, `Hono`, `Astro`, and `Drizzle ORM`.
-- **Accessible & Offline-First Software** — **Pathok (BlindReader)**, a native Android (`Kotlin`, `Jetpack Compose`, `Room`, `Hilt`) offline Bangla/English reader engineered for blind users with chunked TTS and TalkBack ergonomics, and **BrailleType Academy**, a multi-language (`EN` · `BN` · `UR` · `AR`) 6-dot Braille & QWERTY typing PWA.
-- **Open-Source Developer Tooling** — Small, practical tools for running AI coding agents safely from anywhere and local offline desktop productivity on Linux.
+- **Accessible & Offline-First Software** — **[Pathok (Readr)](https://github.com/azubair313/pathok)**, a native Android (`Kotlin`, `Jetpack Compose`, `Room`, `Hilt`) offline Bangla/English reader engineered for blind users with chunked TTS and TalkBack ergonomics, and **BrailleType Academy**, a multi-language (`EN` · `BN` · `UR` · `AR`) 6-dot Braille & QWERTY typing PWA.
+- **Open-Source Developer Tooling** — Practical utilities for running AI coding agents safely from anywhere and local offline desktop productivity on Linux.
 
 ---
 
-### Featured Open Source & Public Builds
+### Featured Systems & Open Source
 
 <table>
+  <tr>
+    <td width="50%" valign="top">
+      <strong><a href="https://github.com/azubair313/pathok">Pathok (Readr)</a></strong> &nbsp;<code>Showcase</code><br/>
+      Offline, TalkBack-first Android book reader for blind &amp; low-vision students — chunked Bangla/English TTS queue, voice notes, offline dictionary, and SHA-256 versioned Cloudflare R2 book packs.<br/><br/>
+      <sub><code>Kotlin</code> · <code>Jetpack Compose</code> · <code>Room / Hilt</code> · <code>CF Workers &amp; R2</code></sub>
+    </td>
+    <td width="50%" valign="top">
+      <strong><a href="https://github.com/azubair313/budnest-showcase">Budnest</a></strong> &nbsp;<code>Showcase</code><br/>
+      Privacy-first daily school-week operations PWA (attendance, allergen lunch handouts, checklists, consent-gated family updates) — APPI-aligned, zero child photos, OpenAPI-first.<br/><br/>
+      <sub><code>Cloudflare Workers</code> · <code>D1</code> · <code>Astro 5</code> · <code>React 19</code> · <code>OpenAPI 3</code></sub>
+    </td>
+  </tr>
   <tr>
     <td width="50%" valign="top">
       <strong><a href="https://github.com/azubair313/telegram-agent-relay">telegram-agent-relay</a></strong> &nbsp;<code>v0.3.0</code><br/>
@@ -44,18 +56,6 @@
       <strong><a href="https://github.com/azubair313/edu_kids">edu_kids</a></strong><br/>
       Interactive React Native learning playground and audio-guided mini-games for young children with voice prompts and tactile feedback.<br/><br/>
       <sub><code>React Native</code> · <code>TypeScript</code> · <code>Audio UX</code></sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <strong><a href="https://github.com/azubair313/poc_ai_venue_reservation">poc_ai_venue_reservation</a></strong><br/>
-      Natural-language venue search and booking proof of concept combining structured tool calling with Claude AI.<br/><br/>
-      <sub><code>TypeScript</code> · <code>Claude AI</code> · <code>NLP</code></sub>
-    </td>
-    <td width="50%" valign="top">
-      <strong><a href="https://github.com/azubair313/finance-dashboard">finance-dashboard</a></strong><br/>
-      Minimal, fast personal finance dashboard prototype exploring clean information density with Astro 5 and Tailwind CSS v4.<br/><br/>
-      <sub><code>Astro 5</code> · <code>Tailwind v4</code> · <code>TypeScript</code></sub>
     </td>
   </tr>
 </table>
