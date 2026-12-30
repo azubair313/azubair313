@@ -3,10 +3,11 @@
 </p>
 
 <p align="center">
+  <a href="https://abuzubair.dev"><img src="https://img.shields.io/badge/Portfolio-abuzubair.dev-0F172A?style=for-the-badge&labelColor=2563EB" alt="Portfolio" /></a>&nbsp;
   <a href="https://sylergy.net"><img src="https://img.shields.io/badge/Sylergy-sylergy.net-263944?style=for-the-badge&labelColor=EC571B" alt="Sylergy" /></a>&nbsp;
   <a href="https://www.linkedin.com/in/abu-zubair/"><img src="https://img.shields.io/badge/LinkedIn-abu--zubair-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>&nbsp;
   <a href="https://www.linkedin.com/company/sylergy/"><img src="https://img.shields.io/badge/Company-Sylergy-1E293B?style=for-the-badge&logo=linkedin&logoColor=white" alt="Sylergy LinkedIn" /></a>&nbsp;
-  <a href="mailto:studio.zubair@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-334155?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="mailto:hello@abuzubair.dev"><img src="https://img.shields.io/badge/Email-hello@abuzubair.dev-334155?style=for-the-badge" alt="Email" /></a>
 </p>
 
 ---
